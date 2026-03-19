@@ -1,65 +1,147 @@
-import Image from "next/image";
+"use client";
+
+import { Navbar1 } from "@/components/ui/navbar-1";
+import { SplineScene } from "@/components/ui/splite";
+import { Feature108 } from "@/components/ui/shadcnblocks-com-feature108";
+import { LogoCloud } from "@/components/ui/logo-cloud-2";
+import { EvervaultCard } from "@/components/ui/evervault-card";
+import { WorldMap } from "@/components/ui/world-map";
+import { TestimonialsColumn } from "@/components/ui/testimonials-columns-1";
+import { FaqsSection } from "@/components/ui/faqs-1";
+import { motion } from "framer-motion";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+    <main className="min-h-screen bg-white dark:bg-black">
+      {/* Navbar */}
+      <Navbar1 />
+
+      {/* Hero Section with Spline Scene */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="text-center mb-12"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+            <h1 className="text-4xl md:text-6xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-primary/50 mb-6">
+              Build Better Products
+            </h1>
+            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
+              A collection of beautiful components to help you build amazing web experiences
+            </p>
+          </motion.div>
+          <SplineScene 
+            scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode" 
+            className="w-full h-full"
+          />
+        </div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-20">
+        <Feature108 />
+      </section>
+
+      {/* Logo Cloud Section */}
+      <section className="py-20 bg-muted/50">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Trusted by Industry Leaders</h2>
+          <LogoCloud />
+        </div>
+      </section>
+
+      {/* Evervault Card Section */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Interactive Components</h2>
+          <div className="flex justify-center">
+            <div className="w-full max-w-sm">
+              <EvervaultCard text="hover" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* World Map Section */}
+      <section className="py-20 bg-muted/50">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Global Reach</h2>
+          <WorldMap
+            dots={[
+              {
+                start: { lat: 64.2008, lng: -149.4937 },
+                end: { lat: 34.0522, lng: -118.2437 },
+              },
+              {
+                start: { lat: 64.2008, lng: -149.4937 },
+                end: { lat: -15.7975, lng: -47.8919 },
+              },
+              {
+                start: { lat: -15.7975, lng: -47.8919 },
+                end: { lat: 38.7223, lng: -9.1393 },
+              },
+              {
+                start: { lat: 51.5074, lng: -0.1278 },
+                end: { lat: 28.6139, lng: 77.209 },
+              },
+              {
+                start: { lat: 28.6139, lng: 77.209 },
+                end: { lat: 43.1332, lng: 131.9113 },
+              },
+              {
+                start: { lat: 28.6139, lng: 77.209 },
+                end: { lat: -1.2921, lng: 36.8219 },
+              },
+            ]}
+          />
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">What Our Clients Say</h2>
+          <div className="flex justify-center gap-6 overflow-hidden">
+            <TestimonialsColumn
+              testimonials={[
+                {
+                  text: "This ERP revolutionized our operations, streamlining finance and inventory.",
+                  image: "https://randomuser.me/api/portraits/women/1.jpg",
+                  name: "Briana Patton",
+                  role: "Operations Manager",
+                },
+                {
+                  text: "Implementing this ERP was smooth and quick. The customizable interface made training effortless.",
+                  image: "https://randomuser.me/api/portraits/men/2.jpg",
+                  name: "Bilal Ahmed",
+                  role: "IT Manager",
+                },
+                {
+                  text: "The support team is exceptional, guiding us through setup and providing ongoing assistance.",
+                  image: "https://randomuser.me/api/portraits/women/3.jpg",
+                  name: "Saman Malik",
+                  role: "Customer Support Lead",
+                },
+              ]} 
+              duration={15} 
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* FAQs Section */}
+      <section className="py-20 bg-muted/50">
+        <FaqsSection />
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t py-12 bg-muted/30">
+        <div className="container mx-auto px-4 text-center text-muted-foreground">
+          <p className="text-sm">© 2024 Your Company. All rights reserved.</p>
+        </div>
+      </footer>
+    </main>
   );
 }

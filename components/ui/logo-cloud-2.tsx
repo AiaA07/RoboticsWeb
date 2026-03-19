@@ -25,7 +25,7 @@ export function LogoCloud({ className, ...props }: LogoCloudProps) {
         className="relative border-r border-b bg-secondary dark:bg-secondary/30"
         logo={{
           src: "https://svgl.app/library/nvidia-wordmark-light.svg",
-          alt: "NVIDIA",
+          alt: "Nvidia Logo",
         }}
       >
         <PlusIcon
@@ -37,16 +37,16 @@ export function LogoCloud({ className, ...props }: LogoCloudProps) {
       <LogoCard
         className="border-b md:border-r"
         logo={{
-          src: "https://svgl.app/library/microsoft_wordmark_dark.svg",
-          alt: "Microsoft",
+          src: "https://svgl.app/library/supabase_wordmark_light.svg",
+          alt: "Supabase Logo",
         }}
       />
 
       <LogoCard
         className="relative border-r border-b md:bg-secondary dark:md:bg-secondary/30"
         logo={{
-          src: "https://svgl.app/library/amazon_wordmark_light.svg",
-          alt: "Amazon",
+          src: "https://svgl.app/library/github_wordmark_light.svg",
+          alt: "GitHub Logo",
         }}
       >
         <PlusIcon
@@ -62,16 +62,16 @@ export function LogoCloud({ className, ...props }: LogoCloudProps) {
       <LogoCard
         className="relative border-b bg-secondary md:bg-background dark:bg-secondary/30 md:dark:bg-background"
         logo={{
-          src: "https://svgl.app/library/google_wordmark_light.svg",
-          alt: "Google",
+          src: "https://svgl.app/library/openai_wordmark_light.svg",
+          alt: "OpenAI Logo",
         }}
       />
 
       <LogoCard
         className="relative border-r border-b bg-secondary md:border-b-0 md:bg-background dark:bg-secondary/30 md:dark:bg-background"
         logo={{
-          src: "https://svgl.app/library/intel_wordmark_light.svg",
-          alt: "Intel",
+          src: "https://svgl.app/library/turso-wordmark-light.svg",
+          alt: "Turso Logo",
         }}
       >
         <PlusIcon
@@ -83,24 +83,24 @@ export function LogoCloud({ className, ...props }: LogoCloudProps) {
       <LogoCard
         className="border-b bg-background md:border-r md:border-b-0 md:bg-secondary dark:md:bg-secondary/30"
         logo={{
-          src: "https://svgl.app/library/samsung_wordmark_light.svg",
-          alt: "Samsung",
+          src: "https://svgl.app/library/clerk-wordmark-light.svg",
+          alt: "Clerk Logo",
         }}
       />
 
       <LogoCard
         className="border-r"
         logo={{
-          src: "https://svgl.app/library/bmw.svg",
-          alt: "BMW",
+          src: "https://svgl.app/library/claude-ai-wordmark-icon_light.svg",
+          alt: "Claude AI Logo",
         }}
       />
 
       <LogoCard
         className="bg-secondary dark:bg-secondary/30"
         logo={{
-          src: "https://svgl.app/library/siemens.svg",
-          alt: "Siemens",
+          src: "https://svgl.app/library/vercel_wordmark.svg",
+          alt: "Vercel Logo",
         }}
       />
 

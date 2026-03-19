@@ -26,10 +26,10 @@ export default function Home() {
             className="text-center mb-12"
           >
             <h1 className="text-4xl md:text-6xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-primary/50 mb-6">
-              Build Better Products
+              The Robot Built for the Real World.
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-              A collection of beautiful components to help you build amazing web experiences
+              10-hour battery. 48 degrees of freedom. Learns your facility in hours, not months. ARES is the humanoid robot that actually deploys.
             </p>
           </motion.div>
           <SplineScene 
@@ -47,7 +47,7 @@ export default function Home() {
       {/* Logo Cloud Section */}
       <section className="py-20 bg-muted/50">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Trusted by Industry Leaders</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Trusted by the World&apos;s Most Demanding Industries</h2>
           <LogoCloud />
         </div>
       </section>
@@ -55,10 +55,10 @@ export default function Home() {
       {/* Evervault Card Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Interactive Components</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Intelligence in Motion</h2>
           <div className="flex justify-center">
             <div className="w-full max-w-sm">
-              <EvervaultCard text="hover" />
+              <EvervaultCard text="ARES" />
             </div>
           </div>
         </div>
@@ -67,32 +67,32 @@ export default function Home() {
       {/* World Map Section */}
       <section className="py-20 bg-muted/50">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Global Reach</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Deployed Across 4 Continents</h2>
           <WorldMap
             dots={[
               {
-                start: { lat: 64.2008, lng: -149.4937 },
-                end: { lat: 34.0522, lng: -118.2437 },
+                start: { lat: 42.3314, lng: -83.0458 },
+                end: { lat: 53.5511, lng: 9.9937 },
               },
               {
-                start: { lat: 64.2008, lng: -149.4937 },
-                end: { lat: -15.7975, lng: -47.8919 },
+                start: { lat: 42.3314, lng: -83.0458 },
+                end: { lat: 1.3521, lng: 103.8198 },
               },
               {
-                start: { lat: -15.7975, lng: -47.8919 },
-                end: { lat: 38.7223, lng: -9.1393 },
+                start: { lat: 35.1495, lng: -90.049 },
+                end: { lat: -23.5505, lng: -46.6333 },
               },
               {
-                start: { lat: 51.5074, lng: -0.1278 },
-                end: { lat: 28.6139, lng: 77.209 },
+                start: { lat: 53.5511, lng: 9.9937 },
+                end: { lat: 25.2048, lng: 55.2708 },
               },
               {
-                start: { lat: 28.6139, lng: 77.209 },
-                end: { lat: 43.1332, lng: 131.9113 },
+                start: { lat: 25.2048, lng: 55.2708 },
+                end: { lat: 1.3521, lng: 103.8198 },
               },
               {
-                start: { lat: 28.6139, lng: 77.209 },
-                end: { lat: -1.2921, lng: 36.8219 },
+                start: { lat: -23.5505, lng: -46.6333 },
+                end: { lat: 53.5511, lng: 9.9937 },
               },
             ]}
           />
@@ -102,30 +102,30 @@ export default function Home() {
       {/* Testimonials Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">What Our Clients Say</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">What Our Operators Say</h2>
           <div className="flex justify-center gap-6 overflow-hidden">
             <TestimonialsColumn
               testimonials={[
                 {
-                  text: "This ERP revolutionized our operations, streamlining finance and inventory.",
-                  image: "https://randomuser.me/api/portraits/women/1.jpg",
-                  name: "Briana Patton",
-                  role: "Operations Manager",
+                  text: "We cut our line reconfiguration time by 94% and saw a 41% reduction in defects within the first quarter. ARES isn't a pilot program anymore — it's infrastructure.",
+                  image: "https://randomuser.me/api/portraits/men/32.jpg",
+                  name: "Marcus Thorn",
+                  role: "VP Manufacturing, Ridgeline Automotive",
                 },
                 {
-                  text: "Implementing this ERP was smooth and quick. The customizable interface made training effortless.",
-                  image: "https://randomuser.me/api/portraits/men/2.jpg",
-                  name: "Bilal Ahmed",
-                  role: "IT Manager",
+                  text: "We hit 310 picks per hour on our first full overnight shift. No supervisors, no errors, no downtime. I've been in logistics for 18 years — I've never seen a rollout this clean.",
+                  image: "https://randomuser.me/api/portraits/women/44.jpg",
+                  name: "Dana Okafor",
+                  role: "Director of Fulfillment, Meridian Fulfillment Solutions",
                 },
                 {
-                  text: "The support team is exceptional, guiding us through setup and providing ongoing assistance.",
-                  image: "https://randomuser.me/api/portraits/women/3.jpg",
-                  name: "Saman Malik",
-                  role: "Customer Support Lead",
+                  text: "Post-blast inspection used to keep crews waiting four hours. ARES goes in at 30 minutes. It already prevented what would have been a secondary incident. The ROI conversation is secondary to that.",
+                  image: "https://randomuser.me/api/portraits/men/67.jpg",
+                  name: "Yusuf al-Rashid",
+                  role: "Chief Safety Officer, Condor Mining Corp",
                 },
-              ]} 
-              duration={15} 
+              ]}
+              duration={18}
             />
           </div>
         </div>
@@ -139,7 +139,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t py-12 bg-muted/30">
         <div className="container mx-auto px-4 text-center text-muted-foreground">
-          <p className="text-sm">© 2024 Your Company. All rights reserved.</p>
+          <p className="text-sm">© 2025 Nexus Robotics. All rights reserved.</p>
         </div>
       </footer>
     </main>

@@ -1,5 +1,5 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@radix-ui/react-tabs";
-import { Layout, Pointer, Zap } from "lucide-react";
+import { Zap, Crosshair, Rocket } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -28,53 +28,53 @@ interface Feature108Props {
 }
 
 const Feature108 = ({
-  badge = "shadcnblocks.com",
-  heading = "A Collection of Components Built With Shadcn & Tailwind",
-  description = "Join us to build flawless web solutions.",
+  badge = "Nexus Robotics",
+  heading = "Built Different. Deployed Everywhere.",
+  description = "ARES combines best-in-class hardware with on-site AI training — so it works in your facility, not just in our lab.",
   tabs = [
     {
       value: "tab-1",
       icon: <Zap className="h-auto w-4 shrink-0" />,
-      label: "Boost Revenue",
+      label: "Unmatched Endurance",
       content: {
-        badge: "Modern Tactics",
-        title: "Make your site a true standout.",
+        badge: "10-Hour Battery",
+        title: "No shift gaps. No recharging windows.",
         description:
-          "Discover new web trends that help you craft sleek, highly functional sites that drive traffic and convert leads into customers.",
-        buttonText: "See Plans",
+          "ARES runs a full 10-hour production shift on a single charge, with hot-swap capability in under 90 seconds. The only humanoid robot engineered to match your schedule — not the other way around.",
+        buttonText: "See Specs",
         imageSrc:
           "https://shadcnblocks.com/images/block/placeholder-dark-1.svg",
-        imageAlt: "placeholder",
+        imageAlt: "ARES endurance and battery system",
       },
     },
     {
       value: "tab-2",
-      icon: <Pointer className="h-auto w-4 shrink-0" />,
-      label: "Higher Engagement",
+      icon: <Crosshair className="h-auto w-4 shrink-0" />,
+      label: "Precision at Scale",
       content: {
-        badge: "Expert Features",
-        title: "Boost your site with top-tier design.",
+        badge: "48 Degrees of Freedom",
+        title: "Handle tasks that break lesser robots.",
         description:
-          "Use stellar design to easily engage users and strengthen their loyalty. Create a seamless experience that keeps them coming back for more.",
-        buttonText: "See Tools",
+          "6-axis force-torque sensing at the wrist and ankle, combined with an 18-point tactile palm, means ARES feels what it's doing and adjusts in real time. Sub-millimeter placement. Zero part damage.",
+        buttonText: "See Hardware",
         imageSrc:
           "https://shadcnblocks.com/images/block/placeholder-dark-2.svg",
-        imageAlt: "placeholder",
+        imageAlt: "ARES precision manipulation system",
       },
     },
     {
       value: "tab-3",
-      icon: <Layout className="h-auto w-4 shrink-0" />,
-      label: "Stunning Layouts",
+      icon: <Rocket className="h-auto w-4 shrink-0" />,
+      label: "Rapid Deployment",
       content: {
-        badge: "Elite Solutions",
-        title: "Build an advanced web experience.",
+        badge: "4–8 Hour Setup",
+        title: "Train today. Deploy tomorrow.",
         description:
-          "Lift your brand with modern tech that grabs attention and drives action. Create a digital experience that stands out from the crowd.",
-        buttonText: "See Options",
+          "No code required. Use our demonstration-based training interface to teach ARES a new task in a single shift. Native integrations with SAP, Oracle, Manhattan Associates, and all major WMS platforms.",
+        buttonText: "See Deployment",
         imageSrc:
           "https://shadcnblocks.com/images/block/placeholder-dark-3.svg",
-        imageAlt: "placeholder",
+        imageAlt: "ARES rapid deployment interface",
       },
     },
   ],
